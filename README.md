@@ -1,113 +1,99 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=Amir%20Boujneh&fontSize=60&fontAlignY=38&animation=fadeIn&desc=Backend%20%7C%20Distributed%20Systems%20%7C%20AI%20Orchestration&descAlignY=58&descSize=18" width="100%" alt="Header"/>
+  <img src="assets/header.svg" width="100%" alt="Amir Boujneh - Backend / Distributed Systems / AI Orchestration"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Student+and+backend+developer;I+build+distributed+systems+with+Go+and+Spring+Boot;I+orchestrate+multi-agent+AI+with+LangGraph;I+ship+with+Docker%2C+CI%2FCD+and+monitoring;Open+to+part-time+roles+and+freelance+missions" alt="Typing animation"/>
+  <a href="mailto:boujnehamir9@gmail.com"><img src="https://img.shields.io/badge/EMAIL-boujnehamir9@gmail.com-FFE600?style=flat-square&labelColor=000000&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Mo7sen007"><img src="https://img.shields.io/badge/GITHUB-Mo7sen007-FF6FB5?style=flat-square&labelColor=000000&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Mo7sen007&label=VISITORS&color=5CE1FF&labelColor=000000&style=flat-square" alt="Visitor counter"/>
 </p>
 
-<p align="center">
-  <a href="mailto:boujnehamir9@gmail.com"><img src="https://img.shields.io/badge/Email-boujnehamir9@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/Mo7sen007"><img src="https://img.shields.io/badge/GitHub-Mo7sen007-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Mo7sen007&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-</p>
+<br/>
 
----
+<img src="assets/sec-about.svg" width="100%" alt="About me"/>
 
-## About me
+```
+ NAME ............ Amir Boujneh
+ LOCATION ........ Tunisia
+ STATUS .......... Student / Backend developer
+ FAVOURITE STUFF . Backend, distributed systems, AI
+ LOOKING FOR ..... Part-time work & freelance missions
+```
 
-I'm a motivated student based in Tunisia, passionate about **backend engineering, distributed systems and AI**. I like building things end to end: designing the API, wiring the infrastructure, shipping it with CI/CD, and watching it run with proper monitoring.
+I like building things **end to end**: designing the API, wiring the infrastructure, shipping it with CI/CD, and watching it run with proper monitoring.
 
-- Building multi-agent AI systems with **LangGraph**
-- Deploying and orchestrating services with **Docker Swarm** and **GitHub Actions**
-- Used to working in teams (5-student project)
-- **Looking for:** part-time work or freelance missions
+* `>>` Building multi-agent AI systems with **LangGraph**
+* `>>` Deploying and orchestrating services with **Docker Swarm** and **GitHub Actions**
+* `>>` Used to working in teams (5-student project)
 
----
+<br/>
 
-## Tech stack
+<img src="assets/sec-stack.svg" width="100%" alt="Tech stack"/>
 
-**Backend**
+| | |
+|:--|:--|
+| **BACKEND** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **FRONTEND** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) |
+| **AI & DATA** | ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_/_PGVector-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **DEVOPS & CLOUD** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) |
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+<br/>
 
-**Frontend**
+<img src="assets/sec-projects.svg" width="100%" alt="Featured projects"/>
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+<table>
+<tr><th align="left">[1] ACADEMIC SOCIAL PLATFORM</th></tr>
+<tr><td>
 
-**AI and Data**
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL_/_PGVector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**DevOps and Cloud**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-
----
-
-## Featured projects
-
-### Academic Social Platform
 A full-stack social network for students, built by a team of 5.
 
-- Posts, comments, **real-time messaging (WebSocket)**, OAuth2/JWT authentication
-- **Multi-agent AI assistant** (LangGraph, Groq, llama-3.3-70b): SQL agent over platform data, RAG agent over PDF/DOCX files (PGVector), web search agent (Tavily) and a user-preference memory agent
-- **Recommendation engine** with an asynchronous scoring system that prioritizes courses, news and academic discussions in each student's feed
-- Auto-generated weekly digest, Redis caching of LLM responses, OCR-based identity verification, Docker Compose deployment
+* Posts, comments, **real-time messaging (WebSocket)**, OAuth2/JWT authentication
+* **Multi-agent AI assistant** (LangGraph, Groq, llama-3.3-70b): SQL agent over platform data, RAG agent over PDF/DOCX files (PGVector), web search agent (Tavily) and a user-preference memory agent
+* **Recommendation engine** with an asynchronous scoring system that prioritizes courses, news and academic discussions in each student's feed
+* Auto-generated weekly digest, Redis caching of LLM responses, OCR-based identity verification, Docker Compose deployment
 
 `Python` `LangGraph` `FastAPI` `PGVector` `Redis` `Spring Boot` `Angular`
 
-### MoHosts
+</td></tr>
+</table>
+
+<table>
+<tr><th align="left">[2] MOHOSTS</th></tr>
+<tr><td>
+
 A SaaS platform to deploy a website straight from a GitHub repository.
 
-- Connect your GitHub account, pick a repo and a custom URL from a dashboard
-- Multi-VPS infrastructure on **Docker Swarm** (one container per site) with **Traefik** for SSL certificates and dynamic routing
-- One-click redeploy and automatic redeploy on every push to `main`
+* Connect your GitHub account, pick a repo and a custom URL from a dashboard
+* Multi-VPS infrastructure on **Docker Swarm** (one container per site) with **Traefik** for SSL certificates and dynamic routing
+* One-click redeploy and automatic redeploy on every push to `main`
 
 `Go` `Docker Swarm` `Traefik` `GitHub API` `VPS`
 
-### [LocalDrop](https://github.com/Mo7sen007/LocalDrop)
+</td></tr>
+</table>
+
+<table>
+<tr><th align="left">[3] <a href="https://github.com/Mo7sen007/LocalDrop">LOCALDROP</a></th></tr>
+<tr><td>
+
 A cross-platform file and folder sharing app for local networks, no Internet or cloud required.
 
-- PIN-code protection, admin dashboard and a command-line tool
+* PIN-code protection, admin dashboard and a command-line tool
 
 `Go` `Gin` `SQLite`
 
----
+</td></tr>
+</table>
 
-## GitHub stats
+<br/>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Mo7sen007&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mo7sen007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
+<img src="assets/sec-stats.svg" width="100%" alt="Stats and snake"/>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mo7sen007&theme=tokyonight&hide_border=true" alt="Streak stats"/>
+  <img src="https://img.shields.io/github/followers/Mo7sen007?style=flat-square&label=FOLLOWERS&labelColor=000000&color=FFE600" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/Mo7sen007/LocalDrop?style=flat-square&label=LOCALDROP%20STARS&labelColor=000000&color=FF6FB5" alt="LocalDrop stars"/>
+  <img src="https://img.shields.io/github/last-commit/Mo7sen007/LocalDrop?style=flat-square&label=LAST%20COMMIT&labelColor=000000&color=5CE1FF" alt="Last commit"/>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mo7sen007&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Activity graph"/>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Mo7sen007?tab=repositories">
-    <img src="https://github-profile-trophy.vercel.app/?username=Mo7sen007&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="Trophies"/>
-  </a>
-</p>
-
-### Contribution snake
 
 <p align="center">
   <picture>
@@ -117,26 +103,33 @@ A cross-platform file and folder sharing app for local networks, no Internet or 
   </picture>
 </p>
 
----
+<br/>
 
-## Experience
+<img src="assets/sec-experience.svg" width="100%" alt="Experience"/>
 
-- **Web Development / Workflow Intern, Novalog**: built an employee and project management web app with an action-tracking system for auditability
-- **Help Desk Intern, Tunisie Telecom**: handled internal support requests, incident routing and intervention reports
+* **Web Development / Workflow Intern, Novalog**: built an employee and project management web app with an action-tracking system for auditability
+* **Help Desk Intern, Tunisie Telecom**: handled internal support requests, incident routing and intervention reports
 
----
+<br/>
 
-## Languages
+<img src="assets/sec-languages.svg" width="100%" alt="Languages"/>
 
-Arabic (native) · English (very good, written and spoken) · French (intermediate)
+```
+ ARABIC  [##########]  NATIVE
+ ENGLISH [#########-]  VERY GOOD (written and spoken)
+ FRENCH  [#####-----]  INTERMEDIATE
+```
 
----
+<br/>
 
-## Let's work together
+<img src="assets/sec-contact.svg" width="100%" alt="Let's work together"/>
 
 I'm available for **part-time positions and freelance projects**, especially around backend development, AI agent systems and deployment automation.
-Reach me at **boujnehamir9@gmail.com**.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=120&section=footer" width="100%" alt="Footer"/>
+  <a href="mailto:boujnehamir9@gmail.com"><img src="https://img.shields.io/badge/HIRE_ME-boujnehamir9@gmail.com-FFE600?style=for-the-badge&labelColor=000000" alt="Hire me"/></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Site under construction"/>
 </p>
